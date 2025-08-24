@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smiles Everyday</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Smiles Everyday</h1>
+    <p class="project-description">A project focused on bringing smiles back to peoples faces with gentle reminders 💛 Click on the button that describes how you're feeling to start.</p>
+    <p class="description">
+      How are you feeling today?</p>
+
+    <div class="buttons">
+      <button onclick="generateCard('down')" aria-label="I'm feeling down">I'm feeling down</button>
+      <button onclick="generateCard('stressed')" aria-label="I'm feeling stressed">I'm feeling stressed</button>
+      <button onclick="generateCard('anxious')" aria-label="I'm feeling anxious">I'm feeling anxious</button>
+      <button onclick="generateCard('lonely')" aria-label="I'm feeling lonely">I'm feeling lonely</button>
+      <button onclick="generateCard('suicidal')" aria-label="I'm feeling suicidal">I'm feeling hopeless</button>
+    </div>
+
+    <div id="card-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
